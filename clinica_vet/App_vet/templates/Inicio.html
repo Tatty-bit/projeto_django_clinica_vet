@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Home</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        <h1>Bem-vindo à Clínica Veterinária</h1>
+          {% csrf_token %}
+        <nav>
+            <ul>
+                <li><a href="{% url 'cadastrar_tutor' %}">Cadastrar Tutor</a></li>
+        
+                <li><a href="{% url 'cadastrar_animal' %}">Cadastrar Animal</a></li>
+                <li><a href="{%url 'cadstrar_tutor'}">Cadstrar Tutor</a></li>
+                <li><a href="{% url 'home' %}">Início</a></li>
+               
+            </ul>
+        </nav>
+    </body>
+<style>
+    
+    
+    
+    .nav-button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin-right: 10px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        text-decoration: none;
+        transition: background 0.2s;
+    }
+    .nav-button:hover {
+        background-color: #217dbb;
+    }
+</style>
+<script>
+    // Optional: Prevent default link styling if JS is enabled
+</script>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    h1 {
+        color: #2c3e50;
+    }
+    nav ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    nav ul li {
+        display: inline;
+        margin-right: 15px;
+    }
+    nav ul li a {
+        text-decoration: none;
+        color: #3498db;
+    }
+    nav ul li a:hover {
+        text-decoration: underline;
+    }
+</style>
+
